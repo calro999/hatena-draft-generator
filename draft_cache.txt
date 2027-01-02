@@ -96,3 +96,4 @@ captain-os_sos0002
 e-earphone_shokz-openrunpro2
 garmin-official_010-13383-10
 ankerdirect_a3117
+logicool_4943765061724
